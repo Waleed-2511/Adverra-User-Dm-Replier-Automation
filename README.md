@@ -1,2 +1,2 @@
 # Adverra-User-Dm-Replier-Automation
-The Adverra DM Bot is an AI-powered assistant that automates direct messages for Adverra Solutions. It welcomes new leads, explains services, answers pricing queries, and guides prospects toward free consultations. With friendly, benefit-driven replies, it boosts engagement and turns DMs into real business opportunities.
+I built a custom AI DM Bot for Adverra Solutionz, a marketing agency, to automate user message replies. The bot welcomes leads, explains services, handles pricing queries, and promotes free consultations. With friendly, benefit-driven responses, it turns DMs into real business opportunities.
